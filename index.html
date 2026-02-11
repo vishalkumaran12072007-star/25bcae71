@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stephen Samuel S | Cyber HUD Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI", monospace;
+}
+
+body{
+    background: linear-gradient(135deg,#030712,#000);
+    color:#00ffcc;
+    min-height:100vh;
+}
+
+/* HUD Frame */
+body::before{
+    content:"";
+    position:fixed;
+    inset:15px;
+    border:2px solid rgba(0,255,204,0.35);
+    box-shadow:0 0 25px rgba(0,255,204,0.2);
+    pointer-events:none;
+}
+
+/* Header */
+header{
+    text-align:center;
+    padding:45px 20px;
+    border-bottom:1px solid rgba(0,255,204,0.3);
+}
+
+header h1{
+    font-size:2.8rem;
+    letter-spacing:5px;
+    text-shadow:0 0 15px #00ffcc;
+}
+
+header p{
+    margin-top:10px;
+    color:#9ffff0;
+    letter-spacing:2px;
+}
+
+/* Sections */
+section{
+    padding:40px 10%;
+}
+
+.panel{
+    border:1px solid rgba(0,255,204,0.45);
+    padding:25px;
+    margin-bottom:30px;
+    background:rgba(0,0,0,0.45);
+    box-shadow:0 0 20px rgba(0,255,204,0.15);
+}
+
+.panel h2{
+    margin-bottom:15px;
+    color:#00ffe1;
+    letter-spacing:3px;
+    border-bottom:1px dashed rgba(0,255,204,0.4);
+    padding-bottom:8px;
+}
+
+ul{
+    list-style:none;
+    line-height:1.9;
+}
+
+ul li::before{
+    content:"▸ ";
+    color:#00ffcc;
+}
+
+/* Contact links */
+.contact a{
+    display:block;
+    margin-top:12px;
+    color:#00ffcc;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.contact a:hover{
+    text-shadow:0 0 12px #00ffcc;
+    transform:translateX(6px);
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:20px;
+    font-size:0.85rem;
+    color:#7fffe8;
+    border-top:1px solid rgba(0,255,204,0.3);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>STEPHEN SAMUEL S</h1>
+    <p>CYBER HUD INTERFACE | STUDENT PORTFOLIO</p>
+</header>
+
+<section>
+
+    <div class="panel">
+        <h2>ABOUT ME</h2>
+        <p>
+            I am a BCA student with a strong interest in technology and modern computing
+            systems. I enjoy learning how software works and exploring cyber-style
+            digital interfaces. My goal is to develop strong technical skills and
+            grow in the field of computer applications.
+        </p>
+    </div>
+
+    <div class="panel">
+        <h2>EDUCATION</h2>
+        <ul>
+            <li>
+                <strong>10th Grade</strong><br>
+                Krupa English High School
+            </li>
+            <li>
+                <strong>12th Grade (PUC)</strong><br>
+                Cathedral Composite PU College
+            </li>
+            <li>
+                <strong>Bachelor of Computer Applications (BCA)</strong><br>
+                Kristu Jayanti Deemed to Be University
+            </li>
+        </ul>
+    </div>
+
+    <div class="panel contact">
+        <h2>CONTACT</h2>
+
+        <!-- Phone -->
+        <a href="tel:+918105048596">📞 Call: 81050 48596</a>
+
+        <!-- Email -->
+        <a href="mailto:25bcae64@kristujayanti.com">
+            📧 Email: 25bcae64@kristujayanti.com
+        </a>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Stephen Samuel S | Cyber HUD Portfolio
+</footer>
+
+</body>
+</html>
